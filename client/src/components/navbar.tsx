@@ -30,16 +30,12 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
-            <div className="flex-shrink-0 flex items-center space-x-3">
+            <div className="flex-shrink-0 flex items-center">
               <img 
-                src="/src/assets/house-icon.svg" 
-                alt="James's Imóveis" 
-                className="h-12 w-12"
+                src="/src/assets/logo.svg" 
+                alt="James's Acessórias Logo" 
+                className="h-12 w-auto"
               />
-              <div className="flex flex-col">
-                <h1 className="text-xl font-bold text-blue-900">James's Imóveis</h1>
-                <p className="text-sm text-gray-600">Ache sua casa aqui</p>
-              </div>
             </div>
           </div>
           

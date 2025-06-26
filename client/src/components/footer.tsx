@@ -20,17 +20,14 @@ export default function Footer() {
           <div>
             <div className="flex items-center mb-4">
               <img 
-                src="/src/assets/house-icon.svg" 
-                alt="James's Imóveis" 
+                src="/src/assets/logo-icon.svg" 
+                alt="James's Acessórias" 
                 className="w-12 h-12 mr-3"
               />
-              <div>
-                <span className="text-xl font-bold">James's Imóveis</span>
-                <p className="text-sm text-gray-400">Ache sua casa aqui</p>
-              </div>
+              <span className="text-xl font-bold">James's Acessórias</span>
             </div>
             <p className="text-gray-400 mb-4">
-              Especialistas em assessoria imobiliária para compra e aluguel.
+              Transformando sonhos em realidade através da assessoria imobiliária especializada.
             </p>
             <div className="flex space-x-4">
               <button 

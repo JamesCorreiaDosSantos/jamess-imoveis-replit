@@ -22,11 +22,8 @@ export default function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="text-white">
             <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-              James's <span className="text-accent">Imóveis</span>
+              <span className="text-accent">Ache Sua Casa</span> Aqui
             </h1>
-            <h2 className="text-2xl md:text-3xl font-semibold mb-4 text-yellow-300">
-              Ache Sua Casa Aqui
-            </h2>
             <p className="text-xl mb-8 text-blue-100">
               Especialistas em assessoria imobiliária para compra e aluguel. Ache sua casa aqui com atendimento personalizado e especializado.
             </p>
