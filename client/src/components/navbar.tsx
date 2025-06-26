@@ -31,10 +31,11 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
             <div className="flex-shrink-0 flex items-center">
-              <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center mr-3">
-                <i className="fas fa-home text-white text-xl"></i>
-              </div>
-              <span className="text-xl font-bold text-gray-900">James's Acessórias</span>
+              <img 
+                src="/src/assets/logo.svg" 
+                alt="James's Acessórias Logo" 
+                className="h-12 w-auto"
+              />
             </div>
           </div>
           

@@ -8,7 +8,7 @@ export default function Services() {
       aluguel: "Olá! Estou procurando um imóvel para alugar e gostaria de mais informações"
     };
     const message = messages[service as keyof typeof messages];
-    const whatsappUrl = `https://wa.me/5511999999999?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/5511955592454?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, "_blank");
   };
 

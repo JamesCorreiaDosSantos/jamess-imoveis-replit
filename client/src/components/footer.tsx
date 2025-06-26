@@ -1,6 +1,6 @@
 export default function Footer() {
   const handleWhatsAppClick = () => {
-    const whatsappUrl = "https://wa.me/5511999999999";
+    const whatsappUrl = "https://wa.me/5511955592454";
     window.open(whatsappUrl, "_blank");
   };
 
@@ -19,9 +19,11 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
             <div className="flex items-center mb-4">
-              <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center mr-3">
-                <i className="fas fa-home text-white text-xl"></i>
-              </div>
+              <img 
+                src="/src/assets/logo-icon.svg" 
+                alt="James's Acessórias" 
+                className="w-12 h-12 mr-3"
+              />
               <span className="text-xl font-bold">James's Acessórias</span>
             </div>
             <p className="text-gray-400 mb-4">
@@ -35,7 +37,7 @@ export default function Footer() {
                 <i className="fab fa-whatsapp text-xl"></i>
               </button>
               <a 
-                href="https://facebook.com/jamesacessorias" 
+                href="https://www.facebook.com/profile.php?id=61577594859853" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 hover:text-white transition-colors"
@@ -86,8 +88,8 @@ export default function Footer() {
           <div>
             <h4 className="text-lg font-semibold mb-4">Contato</h4>
             <div className="space-y-2 text-gray-400">
-              <p><i className="fab fa-whatsapp mr-2"></i>(11) 99999-9999</p>
-              <p><i className="fas fa-envelope mr-2"></i>contato@jamesacessorias.com.br</p>
+              <p><i className="fab fa-whatsapp mr-2"></i>(11) 95559-2454</p>
+              <p><i className="fas fa-envelope mr-2"></i>jamessacessorias@gmail.com</p>
               <p><i className="fas fa-map-marker-alt mr-2"></i>São Paulo, SP</p>
             </div>
           </div>

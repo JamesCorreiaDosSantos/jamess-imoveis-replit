@@ -86,7 +86,15 @@ The application is configured for deployment on Replit's platform:
 
 Preferred communication style: Simple, everyday language.
 
+## Contact Information
+
+- **WhatsApp**: (11) 95559-2454
+- **Facebook**: https://www.facebook.com/profile.php?id=61577594859853
+- **Email**: jamessacessorias@gmail.com
+- **Location**: São Paulo, SP
+
 ## Changelog
 
 Changelog:
 - June 25, 2025. Initial setup
+- June 26, 2025. Updated with real contact information and custom SVG logos

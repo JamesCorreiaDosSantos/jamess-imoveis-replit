@@ -60,7 +60,7 @@ export default function Contact() {
 
   const handleWhatsAppClick = () => {
     const message = "Olá! Gostaria de saber mais sobre os serviços da James's Acessórias";
-    const whatsappUrl = `https://wa.me/5511999999999?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/5511955592454?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, "_blank");
   };
 
@@ -68,16 +68,16 @@ export default function Contact() {
     {
       icon: "fab fa-whatsapp",
       title: "WhatsApp",
-      description: "(11) 99999-9999",
+      description: "(11) 95559-2454",
       color: "bg-green-500",
       onClick: handleWhatsAppClick
     },
     {
       icon: "fab fa-facebook-f",
       title: "Facebook",
-      description: "@jamesacessorias",
+      description: "James's Acessórias",
       color: "bg-blue-600",
-      onClick: () => window.open("https://facebook.com/jamesacessorias", "_blank")
+      onClick: () => window.open("https://www.facebook.com/profile.php?id=61577594859853", "_blank")
     },
     {
       icon: "fab fa-instagram",
@@ -89,9 +89,9 @@ export default function Contact() {
     {
       icon: "fas fa-envelope",
       title: "Email",
-      description: "contato@jamesacessorias.com.br",
+      description: "jamessacessorias@gmail.com",
       color: "bg-gray-600",
-      onClick: () => window.open("mailto:contato@jamesacessorias.com.br")
+      onClick: () => window.open("mailto:jamessacessorias@gmail.com")
     }
   ];
 
