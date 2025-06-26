@@ -20,9 +20,9 @@ export default function Footer() {
           <div>
             <div className="flex items-center mb-4">
               <img 
-                src="/src/assets/logo-icon-artistic.svg" 
+                src="/src/assets/logo-icon.svg" 
                 alt="James's Acessórias" 
-                className="w-16 h-16 mr-3"
+                className="w-12 h-12 mr-3"
               />
               <span className="text-xl font-bold">James's Acessórias</span>
             </div>

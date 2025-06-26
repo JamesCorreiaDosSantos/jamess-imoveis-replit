@@ -32,9 +32,9 @@ export default function Navbar() {
           <div className="flex items-center">
             <div className="flex-shrink-0 flex items-center">
               <img 
-                src="/src/assets/logo-artistic.svg" 
+                src="/src/assets/logo.svg" 
                 alt="James's Acessórias Logo" 
-                className="h-14 w-auto"
+                className="h-12 w-auto"
               />
             </div>
           </div>
