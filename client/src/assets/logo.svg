@@ -21,7 +21,7 @@
   </text>
   
   <!-- Tagline -->
-  <text x="65" y="52" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#EAB308">
-    ACHE SUA CASA AQUI
+  <text x="65" y="52" font-family="Inter, sans-serif" font-size="8" font-weight="400" fill="#6B7280">
+    Ache sua casa aqui
   </text>
 </svg>

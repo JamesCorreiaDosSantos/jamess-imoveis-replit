@@ -21,18 +21,11 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="text-white">
-            <div className="mb-6">
-              <div className="inline-block bg-gradient-to-r from-yellow-400 to-yellow-300 text-blue-900 px-8 py-4 rounded-xl shadow-2xl border-3 border-yellow-200 transform hover:scale-105 transition-transform duration-300">
-                <h2 className="text-3xl md:text-4xl font-black tracking-wider drop-shadow-sm">
-                  🏠 ACHE SUA CASA AQUI 🏠
-                </h2>
-              </div>
-            </div>
             <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-              James's <span className="text-accent">Acessórias</span>
+              <span className="text-accent">Ache Sua Casa</span> Aqui
             </h1>
             <p className="text-xl mb-8 text-blue-100">
-              Especialistas em assessoria imobiliária para compra e aluguel. Atendimento personalizado e especializado.
+              Especialistas em assessoria imobiliária para compra e aluguel. Ache sua casa aqui com atendimento personalizado e especializado.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
