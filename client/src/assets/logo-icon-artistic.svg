@@ -1,0 +1,56 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="houseGradientIcon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4F46E5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3B82F6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="roofGradientIcon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#EF4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DC2626;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="keyGradientIcon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D97706;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="backgroundGradientIcon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#F8FAFC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E2E8F0;stop-opacity:1" />
+    </radialGradient>
+    <filter id="shadowIcon" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="url(#backgroundGradientIcon)" stroke="#CBD5E1" stroke-width="1" filter="url(#shadowIcon)"/>
+  
+  <!-- Main house structure -->
+  <rect x="18" y="30" width="28" height="20" fill="url(#houseGradientIcon)" rx="1.5" filter="url(#shadowIcon)"/>
+  
+  <!-- House roof -->
+  <path d="M14 30 L32 12 L50 30 L47 30 L32 17 L17 30 Z" fill="url(#roofGradientIcon)" filter="url(#shadowIcon)"/>
+  
+  <!-- Front door -->
+  <rect x="29" y="38" width="6" height="12" fill="#8B4513" rx="0.5"/>
+  <circle cx="32.5" cy="43" r="0.6" fill="#F59E0B"/>
+  
+  <!-- Windows -->
+  <rect x="21" y="33" width="5" height="5" fill="#87CEEB" rx="0.3" stroke="#4A5568" stroke-width="0.3"/>
+  <rect x="38" y="33" width="5" height="5" fill="#87CEEB" rx="0.3" stroke="#4A5568" stroke-width="0.3"/>
+  
+  <!-- Window crosses -->
+  <line x1="23.5" y1="33" x2="23.5" y2="38" stroke="#4A5568" stroke-width="0.2"/>
+  <line x1="21" y1="35.5" x2="26" y2="35.5" stroke="#4A5568" stroke-width="0.2"/>
+  <line x1="40.5" y1="33" x2="40.5" y2="38" stroke="#4A5568" stroke-width="0.2"/>
+  <line x1="38" y1="35.5" x2="43" y2="35.5" stroke="#4A5568" stroke-width="0.2"/>
+  
+  <!-- Chimney -->
+  <rect x="39" y="18" width="3" height="8" fill="#8B4513"/>
+  <rect x="38.5" y="17" width="4" height="1.5" fill="#A0522D"/>
+  
+  <!-- Key symbol -->
+  <circle cx="47" cy="19" r="3" fill="url(#keyGradientIcon)" stroke="#F59E0B" stroke-width="0.8" filter="url(#shadowIcon)"/>
+  <rect x="49" y="18.5" width="8" height="1" fill="url(#keyGradientIcon)" rx="0.5"/>
+  <rect x="55" y="17.5" width="1" height="1" fill="url(#keyGradientIcon)"/>
+  <rect x="55" y="19.5" width="1" height="1" fill="url(#keyGradientIcon)"/>
+</svg>
