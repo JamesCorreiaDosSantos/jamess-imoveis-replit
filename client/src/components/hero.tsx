@@ -22,10 +22,10 @@ export default function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="text-white">
             <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-              Sua Casa Própria <span className="text-accent">Realizada</span>
+              <span className="text-accent">Ache Sua Casa</span> Aqui
             </h1>
             <p className="text-xl mb-8 text-blue-100">
-              Especialistas em assessoria imobiliária para compra e aluguel. Transformamos seu sonho da casa própria em realidade.
+              Especialistas em assessoria imobiliária para compra e aluguel. Ache sua casa aqui com atendimento personalizado e especializado.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
