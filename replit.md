@@ -33,9 +33,11 @@ The application follows a monorepo structure with clear separation between clien
 - **RESTful API**: Simple REST endpoints for contact form submissions
 
 ### Database Schema
-The application uses two main database tables:
+The application uses PostgreSQL with two main database tables:
 - **users**: Basic user authentication (id, username, password)
 - **contacts**: Contact form submissions (id, name, email, phone, service, message, createdAt)
+
+Database integration is fully implemented using Drizzle ORM with Neon PostgreSQL.
 
 ### UI/UX Design
 - **Portuguese Language**: All content is in Brazilian Portuguese
@@ -49,8 +51,9 @@ The application uses two main database tables:
 1. **Contact Form Submission**: Users fill out a contact form with their details and service interest
 2. **Form Validation**: Client-side validation using React Hook Form with Zod schemas
 3. **API Request**: Form data is sent to `/api/contact` endpoint
-4. **Server Processing**: Express server validates data and stores it in PostgreSQL database
+4. **Database Storage**: Express server validates data and stores it in PostgreSQL using Drizzle ORM
 5. **Response Handling**: Success/error feedback is displayed to the user via toast notifications
+6. **Data Persistence**: All contact submissions are permanently stored in the database for future reference
 
 ## External Dependencies
 
@@ -98,3 +101,4 @@ Preferred communication style: Simple, everyday language.
 Changelog:
 - June 25, 2025. Initial setup
 - June 26, 2025. Updated with real contact information and custom SVG logos
+- June 26, 2025. Database integration complete - migrated from memory storage to PostgreSQL with Drizzle ORM
