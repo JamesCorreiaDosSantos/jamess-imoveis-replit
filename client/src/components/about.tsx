@@ -34,7 +34,7 @@ export default function About() {
             />
           </div>
           <div>
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Sobre a James's Acessórias</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Sobre a James's Imóveis</h2>
             <p className="text-lg text-gray-600 mb-6">
               Somos uma empresa focada em ajudar as pessoas a conseguir obter sua casa própria. 
               Com anos de experiência no mercado imobiliário, oferecemos assessoria personalizada 

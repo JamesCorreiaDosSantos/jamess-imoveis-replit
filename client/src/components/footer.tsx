@@ -21,10 +21,10 @@ export default function Footer() {
             <div className="flex items-center mb-4">
               <img 
                 src="/src/assets/logo-icon.svg" 
-                alt="James's Acessórias" 
+                alt="James's Imóveis" 
                 className="w-12 h-12 mr-3"
               />
-              <span className="text-xl font-bold">James's Acessórias</span>
+              <span className="text-xl font-bold">James's Imóveis</span>
             </div>
             <p className="text-gray-400 mb-4">
               Transformando sonhos em realidade através da assessoria imobiliária especializada.
@@ -96,7 +96,7 @@ export default function Footer() {
         </div>
         
         <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-          <p>&copy; 2024 James's Acessórias. Todos os direitos reservados.</p>
+          <p>&copy; 2024 James's Imóveis. Todos os direitos reservados.</p>
           <p className="mt-2">Em parceria com Plano & Plano</p>
         </div>
       </div>

@@ -1,6 +1,6 @@
 export default function WhatsAppFloat() {
   const handleClick = () => {
-    const message = "Olá! Gostaria de saber mais sobre os serviços da James's Acessórias";
+    const message = "Olá! Gostaria de saber mais sobre os serviços da James's Imóveis";
     const whatsappUrl = `https://wa.me/5511955592454?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, "_blank");
   };
