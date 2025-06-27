@@ -6,8 +6,6 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
-import { useMutation } from "@tanstack/react-query";
-import { apiRequest } from "@/lib/queryClient";
 
 interface ContactForm {
   name: string;
@@ -27,35 +25,34 @@ export default function Contact() {
     message: ''
   });
 
-  const contactMutation = useMutation({
-    mutationFn: async (data: ContactForm) => {
-      return await apiRequest('POST', '/api/contact', data);
-    },
-    onSuccess: () => {
-      toast({
-        title: "Mensagem enviada!",
-        description: "Entraremos em contato em breve.",
-      });
-      setFormData({
-        name: '',
-        email: '',
-        phone: '',
-        service: '',
-        message: ''
-      });
-    },
-    onError: (error) => {
-      toast({
-        title: "Erro ao enviar mensagem",
-        description: error.message,
-        variant: "destructive",
-      });
-    },
-  });
-
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    contactMutation.mutate(formData);
+    
+    // Para GitHub Pages, enviamos via WhatsApp
+    const message = `Olá! Meu nome é ${formData.name}.
+    
+Email: ${formData.email}
+Telefone: ${formData.phone}
+Serviço: ${formData.service}
+
+Mensagem: ${formData.message}`;
+
+    const whatsappUrl = `https://wa.me/5511955592454?text=${encodeURIComponent(message)}`;
+    window.open(whatsappUrl, "_blank");
+    
+    toast({
+      title: "Redirecionando para WhatsApp",
+      description: "Sua mensagem será enviada via WhatsApp.",
+    });
+    
+    // Limpar formulário
+    setFormData({
+      name: '',
+      email: '',
+      phone: '',
+      service: '',
+      message: ''
+    });
   };
 
   const handleWhatsAppClick = () => {
@@ -201,9 +198,8 @@ export default function Contact() {
                   <Button 
                     type="submit" 
                     className="w-full bg-primary hover:bg-primary/90"
-                    disabled={contactMutation.isPending}
                   >
-                    {contactMutation.isPending ? "Enviando..." : "Enviar Mensagem"}
+                    Enviar via WhatsApp
                   </Button>
                 </form>
               </CardContent>
